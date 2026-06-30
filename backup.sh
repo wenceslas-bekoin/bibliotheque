@@ -1,0 +1,9 @@
+#!/bin/bash
+
+DATE=$(date +%Y-%m-%d)
+SOURCE=~/bibliotheque
+DEST=~/backup
+
+mkdir -p $DEST
+cp -r $SOURCE $DEST/bibliotheque_$DATE
+echo "Sauvegarde du $DATE effectué dans $DEST"
