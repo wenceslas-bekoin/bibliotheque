@@ -17,8 +17,11 @@ Est le script principal.
 Affiche également la date, et montre le chemin ou nous,
 nous trouvons sur le système linux.
 
-- `livres/listes.txt`
-Contient des listes de livre.
+- `livres/liste_livres.txt`
+Contient la liste des livres: titre, genre et date de publication.
+
+- `livres/liste_auteurs.txt`
+Contient la liste des auteurs, son nom, son prénom et sa nationalité.
 
 ## Utilisation
 
@@ -32,7 +35,11 @@ Contient des listes de livre.
 ```
 ### Consulter la liste des livres
 ```bash
-cat livres/listes.txt
+cat livres/liste_livres.txt
+```
+### Consulter la liste des auteurs
+```bash
+cat livres/liste_auteurs.txt
 ```
 
 ## Auteur
