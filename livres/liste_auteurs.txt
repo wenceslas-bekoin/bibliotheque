@@ -1,0 +1,6 @@
+# Ce fichier contient : Nom de l'auteur, Prénom de l'auteur et sa Nationalité.
+
+* NOM                       PRÉNOM                                      NATIONALITÉ
+
+1. Hugo                     Victor                                      Française
+

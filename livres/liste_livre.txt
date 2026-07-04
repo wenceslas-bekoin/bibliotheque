@@ -1,0 +1,5 @@
+# Contenu: Titre de l'œuvre, Genre, et Date de publication par numéro auteur( fichier: liste_auteurs.txt)
+
+* TITRE                             GENRE                                      DATE DE PUBLICATION
+
+1. Les Misérables                   Roman historique                            1862
