@@ -36,6 +36,6 @@ cat livres/listes.txt
 ```
 
 ## Auteur
-** Bekoin Wenceslas **
+**Bekoin Wenceslas**
 Apprennant en développement web & cybersécurité.
 GitHub: [@wenceslas-bekoin](https://github.com/wenceslas-bekoin)
