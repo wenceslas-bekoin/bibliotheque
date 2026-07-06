@@ -1,16 +1,16 @@
 # Ce fichier contient : Nom de l'auteur, Prénom de l'auteur et sa Nationalité.
 
-* NOM                       PRÉNOM                                      NATIONALITÉ
+id    NOM                       PRÉNOM                                      NATIONALITÉ
 
-1. Hugo                     Victor                                      Française
-2. Achebe                   Chinua                                      Nigériane
-3. Soyinka                  wole                                        Nigériane
-4. Bâ                       Mariama                                     Sénégalaise
-5. Senghor                  Léopold Sédar                               Sénégalaise
-6. Mabanckou                Alain                                       Congolaise
-7. Ben Jelloun             Thar                                         Marocaine
-8. Dadié                   Bernard                                      Ivoirienne     
-9. Mahfouz                 Naguib                                       Égyptienne
-10. Djebar                 Assia                                        Algérienne
-11. Coetzee                J.M                                          Sud-africaine
-12. Gordimer               Nadine                                       Sud-africaine
+1     Hugo                     Victor                                      Française
+2     Achebe                   Chinua                                      Nigériane
+3     Soyinka                  wole                                        Nigériane
+4     Bâ                       Mariama                                     Sénégalaise
+5     Senghor                  Léopold Sédar                               Sénégalaise
+6     Mabanckou                Alain                                       Congolaise
+7     Ben Jelloun             Thar                                         Marocaine
+8     Dadié                   Bernard                                      Ivoirienne     
+9     Mahfouz                 Naguib                                       Égyptienne
+10    Djebar                 Assia                                         Algérienne
+11    Coetzee                J.M                                           Sud-africaine
+12    Gordimer               Nadine                                        Sud-africaine
