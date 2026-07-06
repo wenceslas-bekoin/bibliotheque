@@ -1,5 +1,12 @@
+
 # Contenu: Titre de l'œuvre, Genre, et Date de publication par numéro auteur( fichier: liste_auteurs.txt)
 
 * TITRE                             GENRE                                      DATE DE PUBLICATION
 
 1. Les Misérables                   Roman historique                            1862
+2. Things Fall Apart                Roman                                       1958
+3. The Interpreters                 Roman                                       1965
+4. Une si longue lettre             Roman épistolaire                           1979
+5. Chants d'ombre                   Poesie                                      1945
+6. Verre Cassé                      Roman                                       2005
+7. L'Enfant de sable                Roman                                       1985

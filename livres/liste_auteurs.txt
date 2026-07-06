@@ -3,4 +3,9 @@
 * NOM                       PRÉNOM                                      NATIONALITÉ
 
 1. Hugo                     Victor                                      Française
-
+2. Achebe                   Chinua                                      Nigériane
+3. Soyinka                  wole                                        Nigériane
+4. Bâ                       Mariama                                     Sénégalaise
+5. Senghor                  Léopold Sédar                               Sénégalaise
+6. Mabanckou                Alain                                       Congolaise
+7. Ben                     Jelloum Thar                                 Marocaine
